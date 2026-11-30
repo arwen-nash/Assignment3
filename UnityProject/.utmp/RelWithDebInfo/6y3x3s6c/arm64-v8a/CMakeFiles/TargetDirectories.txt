@@ -1,0 +1,5 @@
+C:/Users/k00318880/Documents/Unity/Assignment3/UnityProject/.utmp/RelWithDebInfo/6y3x3s6c/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/k00318880/Documents/Unity/Assignment3/UnityProject/.utmp/RelWithDebInfo/6y3x3s6c/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/k00318880/Documents/Unity/Assignment3/UnityProject/.utmp/RelWithDebInfo/6y3x3s6c/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/k00318880/Documents/Unity/Assignment3/UnityProject/.utmp/RelWithDebInfo/6y3x3s6c/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/k00318880/Documents/Unity/Assignment3/UnityProject/.utmp/RelWithDebInfo/6y3x3s6c/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
